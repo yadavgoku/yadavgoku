@@ -1,8 +1,11 @@
-<a href="https://github.com/yadavgoku"><img src="tui/header.svg" width="100%" alt="Terminal window: whoami, Yadu Dev, Software Engineer building web products end to end. Stack: rails, node, typescript, next.js, react"></a>
-<img src="tui/about.svg" width="100%" alt="About: I build web applications across the stack: Ruby on Rails and Node.js on the server, TypeScript, React and Next.js in the browser. I started in Ruby, shipping Rails, Sinatra and Spree Commerce apps, and now spend most of my time on TypeScript products.">
-<img src="tui/stack.svg" width="100%" alt="Backend: Ruby, Ruby on Rails, Sinatra, Node.js, Spree Commerce. Frontend: TypeScript, JavaScript, React, Next.js, Tailwind CSS. Tools: Three.js, Framer Motion, Python, Git, Linux.">
-<img src="tui/card-comeback-clan.svg" width="49.5%" alt="comeback-clan (private): habit-accountability PWA built with React, TypeScript, Express and SQLite">
-<img src="tui/card-nearbuy.svg" width="49.5%" alt="nearbuy (private): local e-cart PWA for grocery ordering built with Next.js, TypeScript, Postgres and Socket.IO">
-<a href="https://github.com/yadavgoku/Nebulorion"><img src="tui/card-nebulorion.svg" width="49.5%" alt="Nebulorion: scroll-driven immersive site with a real-time 3D scene, built with Next.js, TypeScript, Three.js and Tailwind"></a>
-<a href="https://github.com/yadavgoku/DataRefine"><img src="tui/card-datarefine.svg" width="49.5%" alt="DataRefine: React app for exploring tabular data with sortable, resizable, filterable tables"></a>
-<img src="tui/metrics.svg" width="100%" alt="7+ years on GitHub, 35 repositories, 340+ contributions in the last year">
+<a href="https://nebulorions.com"><img src="ui/header.svg" width="100%" alt="Yadu Dev K. Full Stack Developer with 7+ years building web apps and PWAs. Founder at Nebulorion Innovations, Full Stack Developer at Lewis and Pecker. Top stack: React, Next.js, Node.js, Rails, Django"></a>
+<img src="ui/about.svg" width="100%" alt="About: Full stack developer with 7+ years of experience building scalable, responsive web applications and PWAs. Frontend in React and Next.js; backend in Node.js, Django and Ruby on Rails. Delivered ERP systems, IoT platforms, e-commerce stores and AML compliance products. Founder of Nebulorion Innovations Pvt Ltd.">
+<img src="ui/experience.svg" width="100%" alt="Experience: Full Stack Developer at Lewis and Pecker (Sep 2025 to present); Senior Frontend Developer at ActionFi (May 2024 to Sep 2025); Application Developer at Internet Mango Solutions (Feb 2020 to Apr 2024); Junior Software Developer at Fact Weavers (Apr 2019 to Jan 2020)">
+<img src="ui/stack.svg" width="100%" alt="Frontend: React.js, Next.js, Redux, TypeScript, JavaScript, TailwindCSS, HTML5, CSS3. Backend: Node.js, Express.js, Ruby on Rails, Python, Django, REST APIs, WebSockets. Database: PostgreSQL, MySQL, MongoDB. Delivery: Docker, AWS EC2, CI/CD, Git, Vite, PWA.">
+<a href="https://nebulorions.com"><img src="ui/card-nebulorion.svg" width="49.5%" alt="Nebulorion: studio building modern web platforms and digital products (founder)"></a>
+<a href="https://revealred.com"><img src="ui/card-revealred.svg" width="49.5%" alt="RevealRed: mobile-first Next.js PWA, first product under Nebulorion"></a>
+<a href="https://nearbuy-neon.vercel.app"><img src="ui/card-nearbuy.svg" width="49.5%" alt="NearBuy: rural quick-commerce PWA, built with Zeocodes"></a>
+<img src="ui/card-comeback-clan.svg" width="49.5%" alt="Comeback Clan (private): habit-accountability PWA">
+<img src="ui/card-offernova.svg" width="49.5%" alt="OfferNova (in development): React and Node.js app">
+<img src="ui/card-winguard.svg" width="49.5%" alt="Winguard ERP (work, Lewis and Pecker): accounting and management platform for jewellery businesses across the GCC">
+<img src="ui/metrics.svg" width="100%" alt="7+ years of experience, 13+ projects delivered, 350+ contributions in the last year">

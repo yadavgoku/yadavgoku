@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 352" width="1200" height="352" role="img" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace">
+<style>
+.blink{animation:bl 1.1s steps(2,start) infinite}
+@keyframes bl{to{visibility:hidden}}
+.sweep{animation:sw 9s linear infinite}
+@keyframes sw{from{transform:translateY(-80px)}to{transform:translateY(432px)}}
+
+</style>
+<defs>
+<radialGradient id="glex" cx="0.5" cy="0" r="1"><stop offset="0" stop-color="#15803d" stop-opacity="0.28"/><stop offset="1" stop-color="#15803d" stop-opacity="0"/></radialGradient>
+<linearGradient id="swex" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00ff66" stop-opacity="0"/><stop offset="1" stop-color="#00ff66" stop-opacity="0.06"/></linearGradient>
+<pattern id="scex" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#00ff66" fill-opacity="0.035"/></pattern>
+<clipPath id="clex"><rect width="1200" height="352" rx="10"/></clipPath>
+<filter id="glowex" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+
+</defs>
+<g clip-path="url(#clex)">
+<rect width="1200" height="352" fill="#020403"/>
+<rect width="1200" height="352" fill="url(#glex)"/>
+<text x="40" y="76" font-size="15"><tspan fill="#22c55e">yadu@github</tspan><tspan fill="#5f8a6c">:</tspan><tspan fill="#15803d">~</tspan><tspan fill="#5f8a6c">$ </tspan><tspan fill="#d7f5df">git log --career</tspan></text><line x1="47" y1="104" x2="47" y2="318" stroke="#15803d" stroke-dasharray="3 5"/><circle cx="47" cy="111" r="5" fill="#00ff66" stroke="#22c55e"/><text x="70" y="116" font-size="14" fill="#5f8a6c" xml:space="preserve">2025-09 → now    </text><text x="250" y="116" font-size="16"><tspan font-weight="700" fill="#00ff66">Full Stack Developer</tspan><tspan fill="#5f8a6c"> @ </tspan><tspan fill="#22c55e">Lewis and Pecker</tspan></text><text x="250" y="140" font-size="14" fill="#d7f5df">ERP and AML compliance platforms for GCC jewellery businesses · React.js, Node.js</text><circle cx="47" cy="173" r="5" fill="#0b3d1e" stroke="#22c55e"/><text x="70" y="178" font-size="14" fill="#5f8a6c" xml:space="preserve">2024-05 → 2025-09</text><text x="250" y="178" font-size="16"><tspan font-weight="700" fill="#00ff66">Senior Frontend Developer</tspan><tspan fill="#5f8a6c"> @ </tspan><tspan fill="#22c55e">ActionFi</tspan></text><text x="250" y="202" font-size="14" fill="#d7f5df">Automation and IoT control dashboards with real-time monitoring · React, Redux, WebSockets</text><circle cx="47" cy="235" r="5" fill="#0b3d1e" stroke="#22c55e"/><text x="70" y="240" font-size="14" fill="#5f8a6c" xml:space="preserve">2020-02 → 2024-04</text><text x="250" y="240" font-size="16"><tspan font-weight="700" fill="#00ff66">Application Developer</tspan><tspan fill="#5f8a6c"> @ </tspan><tspan fill="#22c55e">Internet Mango Solutions</tspan></text><text x="250" y="264" font-size="14" fill="#d7f5df">E-commerce, HR and travel platforms; legacy Rails upgrades · Rails, Node.js, Django, React</text><circle cx="47" cy="297" r="5" fill="#0b3d1e" stroke="#22c55e"/><text x="70" y="302" font-size="14" fill="#5f8a6c" xml:space="preserve">2019-04 → 2020-01</text><text x="250" y="302" font-size="16"><tspan font-weight="700" fill="#00ff66">Junior Software Developer</tspan><tspan fill="#5f8a6c"> @ </tspan><tspan fill="#22c55e">Fact Weavers</tspan></text><text x="250" y="326" font-size="14" fill="#d7f5df">Early-stage product UI, REST APIs and real-time features · React, Next.js</text>
+<rect width="1200" height="352" fill="url(#scex)"/>
+<rect class="sweep" width="1200" height="80" fill="url(#swex)"/>
+<rect width="1200" height="38" fill="#06120b"/>
+<line x1="0" y1="38" x2="1200" y2="38" stroke="#11402a"/>
+<circle cx="22" cy="19" r="5.5" fill="#0b3d1e" stroke="#15803d"/><circle cx="42" cy="19" r="5.5" fill="#0b3d1e" stroke="#15803d"/><circle cx="62" cy="19" r="5.5" fill="#22c55e"/>
+<text x="600.0" y="24" text-anchor="middle" font-size="13" fill="#5f8a6c">~/experience</text>
+<text x="1182" y="24" text-anchor="end" font-size="12" fill="#15803d"></text>
+</g>
+<rect x="0.75" y="0.75" width="1198.5" height="350.5" rx="9.5" fill="none" stroke="#11402a" stroke-width="1.5"/>
+</svg>
