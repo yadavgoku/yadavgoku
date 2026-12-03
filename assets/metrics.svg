@@ -11,18 +11,18 @@
 
 </style>
 <defs>
-<linearGradient id="bgmt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1020"/><stop offset="1" stop-color="#101c36"/></linearGradient>
-<linearGradient id="acmt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#3b82f6"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
-<radialGradient id="g1mt"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
-<radialGradient id="g2mt"><stop offset="0" stop-color="#818cf8" stop-opacity="0.35"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></radialGradient>
-<pattern id="gridmt" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7aa2f7" stroke-opacity="0.07"/></pattern>
+<linearGradient id="bgmt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#030503"/><stop offset="1" stop-color="#0a160d"/></linearGradient>
+<linearGradient id="acmt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#39ff88"/><stop offset="0.5" stop-color="#22c55e"/><stop offset="1" stop-color="#a3e635"/></linearGradient>
+<radialGradient id="g1mt"><stop offset="0" stop-color="#39ff88" stop-opacity="0.35"/><stop offset="1" stop-color="#39ff88" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2mt"><stop offset="0" stop-color="#a3e635" stop-opacity="0.35"/><stop offset="1" stop-color="#a3e635" stop-opacity="0"/></radialGradient>
+<pattern id="gridmt" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#39ff88" stroke-opacity="0.07"/></pattern>
 <clipPath id="clipmt"><rect width="1200" height="130" rx="18"/></clipPath>
 </defs>
 <g clip-path="url(#clipmt)">
 <rect width="1200" height="130" fill="url(#bgmt)"/>
 <rect width="1200" height="130" fill="url(#gridmt)"/>
 
-<text x="200" y="68" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-weight="800" font-size="44" fill="url(#acmt)">7+</text><text x="200" y="100" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#8b9bb4">years on GitHub</text><text x="600" y="68" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-weight="800" font-size="44" fill="url(#acmt)">35</text><text x="600" y="100" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#8b9bb4">repositories</text><line x1="400" y1="30" x2="400" y2="100" stroke="#22304f"/><text x="1000" y="68" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-weight="800" font-size="44" fill="url(#acmt)">340+</text><text x="1000" y="100" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#8b9bb4">contributions in the last year</text><line x1="800" y1="30" x2="800" y2="100" stroke="#22304f"/>
+<text x="200" y="68" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-weight="800" font-size="44" fill="url(#acmt)">7+</text><text x="200" y="100" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#7f9685">years on GitHub</text><text x="600" y="68" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-weight="800" font-size="44" fill="url(#acmt)">35</text><text x="600" y="100" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#7f9685">repositories</text><line x1="400" y1="30" x2="400" y2="100" stroke="#1a3523"/><text x="1000" y="68" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-weight="800" font-size="44" fill="url(#acmt)">340+</text><text x="1000" y="100" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#7f9685">contributions in the last year</text><line x1="800" y1="30" x2="800" y2="100" stroke="#1a3523"/>
 </g>
-<rect x="0.75" y="0.75" width="1198.5" height="128.5" rx="17.5" fill="none" stroke="#22304f" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="1198.5" height="128.5" rx="17.5" fill="none" stroke="#1a3523" stroke-width="1.5"/>
 </svg>

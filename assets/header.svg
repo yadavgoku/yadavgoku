@@ -11,11 +11,11 @@
 
 </style>
 <defs>
-<linearGradient id="bghd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1020"/><stop offset="1" stop-color="#101c36"/></linearGradient>
-<linearGradient id="achd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#3b82f6"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
-<radialGradient id="g1hd"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
-<radialGradient id="g2hd"><stop offset="0" stop-color="#818cf8" stop-opacity="0.35"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></radialGradient>
-<pattern id="gridhd" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7aa2f7" stroke-opacity="0.07"/></pattern>
+<linearGradient id="bghd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#030503"/><stop offset="1" stop-color="#0a160d"/></linearGradient>
+<linearGradient id="achd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#39ff88"/><stop offset="0.5" stop-color="#22c55e"/><stop offset="1" stop-color="#a3e635"/></linearGradient>
+<radialGradient id="g1hd"><stop offset="0" stop-color="#39ff88" stop-opacity="0.35"/><stop offset="1" stop-color="#39ff88" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2hd"><stop offset="0" stop-color="#a3e635" stop-opacity="0.35"/><stop offset="1" stop-color="#a3e635" stop-opacity="0"/></radialGradient>
+<pattern id="gridhd" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#39ff88" stroke-opacity="0.07"/></pattern>
 <clipPath id="cliphd"><rect width="1200" height="300" rx="18"/></clipPath>
 </defs>
 <g clip-path="url(#cliphd)">
@@ -23,18 +23,18 @@
 <rect width="1200" height="300" fill="url(#gridhd)"/>
 <circle class="o1" cx="144" cy="30" r="270" fill="url(#g1hd)"/><circle class="o2" cx="1080" cy="285" r="270" fill="url(#g2hd)"/>
 
-<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#8b9bb4">
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#7f9685">
 <circle cx="44" cy="40" r="6" fill="#ff5f57"/><circle cx="64" cy="40" r="6" fill="#febc2e"/><circle cx="84" cy="40" r="6" fill="#28c840"/>
 <text x="110" y="45">~/yadavgoku</text>
 <text x="1160" y="45" text-anchor="end">software engineer</text>
 </g>
-<line x1="0" y1="66" x2="1200" y2="66" stroke="#22304f"/>
-<text x="600.0" y="158" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-weight="800" font-size="76" fill="#e6edf3">Yadu Dev</text>
+<line x1="0" y1="66" x2="1200" y2="66" stroke="#1a3523"/>
+<text x="600.0" y="158" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-weight="800" font-size="76" fill="#eafff0">Yadu Dev</text>
 <rect x="530.0" y="180" width="140" height="4" rx="2" fill="url(#achd)"/>
-<text x="600.0" y="226" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="23" fill="#c5d1e5">Software Engineer building web products end to end</text>
-<text x="600.0" y="264" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#22d3ee">$ rails · node · typescript · next.js<tspan class="blink" fill="#e6edf3"> ▍</tspan></text>
+<text x="600.0" y="226" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="23" fill="#c9e4d0">Software Engineer building web products end to end</text>
+<text x="600.0" y="264" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#39ff88">$ rails · node · typescript · next.js<tspan class="blink" fill="#eafff0"> ▍</tspan></text>
 <rect class="dash" x="0.75" y="0.75" width="1198.5" height="298.5" rx="17.5" fill="none" stroke="url(#achd)" stroke-width="2.5"/>
 
 </g>
-<rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="17.5" fill="none" stroke="#22304f" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="17.5" fill="none" stroke="#1a3523" stroke-width="1.5"/>
 </svg>
