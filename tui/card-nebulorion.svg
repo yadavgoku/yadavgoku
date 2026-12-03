@@ -17,13 +17,13 @@
 <g clip-path="url(#clc3)">
 <rect width="590" height="250" fill="#020403"/>
 <rect width="590" height="250" fill="url(#glc3)"/>
-<text x="28" y="72" font-size="13"><tspan fill="#5f8a6c">$ </tspan><tspan fill="#22c55e">cat</tspan><tspan fill="#5f8a6c"> README.md</tspan></text><text x="28" y="112" font-size="27" font-weight="700" fill="#00ff66">personal_site</text><text x="28" y="144" font-size="14.5" fill="#d7f5df">Full-stack Ruby on Rails application with</text><text x="28" y="167" font-size="14.5" fill="#d7f5df">a server-rendered UI.</text><rect x="28" y="198" width="124" height="30" rx="4" fill="#0b3d1e" fill-opacity="0.55" stroke="#15803d"/><text x="39" y="218" font-size="13" fill="#d7f5df">Ruby on Rails</text><rect x="161" y="198" width="100" height="30" rx="4" fill="#0b3d1e" fill-opacity="0.55" stroke="#15803d"/><text x="172" y="218" font-size="13" fill="#d7f5df">JavaScript</text>
+<text x="28" y="72" font-size="13"><tspan fill="#5f8a6c">$ </tspan><tspan fill="#22c55e">cat</tspan><tspan fill="#5f8a6c"> README.md</tspan></text><text x="28" y="112" font-size="27" font-weight="700" fill="#00ff66">Nebulorion</text><text x="28" y="144" font-size="14.5" fill="#d7f5df">Scroll-driven immersive site with a real-time</text><text x="28" y="167" font-size="14.5" fill="#d7f5df">3D scene and motion-led storytelling.</text><rect x="28" y="198" width="77" height="30" rx="4" fill="#0b3d1e" fill-opacity="0.55" stroke="#15803d"/><text x="39" y="218" font-size="13" fill="#d7f5df">Next.js</text><rect x="114" y="198" width="100" height="30" rx="4" fill="#0b3d1e" fill-opacity="0.55" stroke="#15803d"/><text x="125" y="218" font-size="13" fill="#d7f5df">TypeScript</text><rect x="223" y="198" width="85" height="30" rx="4" fill="#0b3d1e" fill-opacity="0.55" stroke="#15803d"/><text x="234" y="218" font-size="13" fill="#d7f5df">Three.js</text><rect x="317" y="198" width="85" height="30" rx="4" fill="#0b3d1e" fill-opacity="0.55" stroke="#15803d"/><text x="328" y="218" font-size="13" fill="#d7f5df">Tailwind</text>
 <rect width="590" height="250" fill="url(#scc3)"/>
 <rect class="sweep" width="590" height="80" fill="url(#swc3)"/>
 <rect width="590" height="38" fill="#06120b"/>
 <line x1="0" y1="38" x2="590" y2="38" stroke="#11402a"/>
 <circle cx="22" cy="19" r="5.5" fill="#0b3d1e" stroke="#15803d"/><circle cx="42" cy="19" r="5.5" fill="#0b3d1e" stroke="#15803d"/><circle cx="62" cy="19" r="5.5" fill="#22c55e"/>
-<text x="295.0" y="24" text-anchor="middle" font-size="13" fill="#5f8a6c">~/projects/personal_site</text>
+<text x="295.0" y="24" text-anchor="middle" font-size="13" fill="#5f8a6c">~/projects/Nebulorion</text>
 <text x="572" y="24" text-anchor="end" font-size="12" fill="#15803d">↗</text>
 </g>
 <rect x="0.75" y="0.75" width="588.5" height="248.5" rx="9.5" fill="none" stroke="#11402a" stroke-width="1.5"/>
